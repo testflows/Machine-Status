@@ -7,7 +7,14 @@
   <author>
     <name>TestFlows</name>
   </author>
-  <updated>2026-12-05T21:39:18Z</updated>
+  <updated>2026-12-05T21:55:06Z</updated>
+  <entry>
+    <id>https://status.testflows.com/#sessions/dedicated-ip-1796506758-1796507706</id>
+    <title>Sessions on dedicated-ip in EU operational again</title>
+    <updated>2026-12-05T21:55:06Z</updated>
+    <link href="https://status.testflows.com/#sessions/dedicated-ip-1796506758-1796507706" />
+    <content type="text">Sessions on dedicated-ip in EU was down for 16 minutes, from 2026-12-05 21:39 UTC to 2026-12-05 21:55 UTC.</content>
+  </entry>
   <entry>
     <id>https://status.testflows.com/#sessions/dedicated-ip-1796506758</id>
     <title>Sessions on dedicated-ip in EU down</title>
