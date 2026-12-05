@@ -7,7 +7,14 @@
   <author>
     <name>TestFlows</name>
   </author>
-  <updated>2026-12-04T22:41:02Z</updated>
+  <updated>2026-12-05T01:40:58Z</updated>
+  <entry>
+    <id>https://status.testflows.com/#sessions/standard-ip-1796434858</id>
+    <title>Sessions on standard-ip in EU down</title>
+    <updated>2026-12-05T01:40:58Z</updated>
+    <link href="https://status.testflows.com/#sessions/standard-ip-1796434858" />
+    <content type="text">Sessions on standard-ip in EU down since 2026-12-05 01:40 UTC. Detected automatically.</content>
+  </entry>
   <entry>
     <id>https://status.testflows.com/#sessions/dedicated-ip-1796424062</id>
     <title>Sessions on dedicated-ip in EU down</title>
