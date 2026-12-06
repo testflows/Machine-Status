@@ -1,5 +1,5 @@
 {
- "updated": 1796575468,
+ "updated": 1796577025,
  "since": 1794754776,
  "stale_after": 4500,
  "components": [
@@ -21,7 +21,7 @@
   {
    "id": "sessions/dedicated-ip",
    "name": "Sessions on dedicated-ip in EU",
-   "level": "operational"
+   "level": "down"
   },
   {
    "id": "sessions/standard-ie",
@@ -106,6 +106,12 @@
    "level": "down",
    "from": 1796531052,
    "to": 1796532003
+  },
+  {
+   "component": "sessions/dedicated-ip",
+   "level": "down",
+   "from": 1796577025,
+   "to": null
   }
  ]
 }
