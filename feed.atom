@@ -7,7 +7,14 @@
   <author>
     <name>TestFlows</name>
   </author>
-  <updated>2026-12-06T22:26:17Z</updated>
+  <updated>2026-12-07T06:25:09Z</updated>
+  <entry>
+    <id>https://status.testflows.com/#api-1796624709</id>
+    <title>API degraded</title>
+    <updated>2026-12-07T06:25:09Z</updated>
+    <link href="https://status.testflows.com/#api-1796624709" />
+    <content type="text">API degraded since 2026-12-07 06:25 UTC. Detected automatically.</content>
+  </entry>
   <entry>
     <id>https://status.testflows.com/#sessions/standard-ip-1796595030-1796595977</id>
     <title>Sessions on standard-ip in EU operational again</title>
