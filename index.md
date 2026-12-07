@@ -2,11 +2,11 @@
 
 > The current status of TestFlows Machine. The website, the API and sessions are checked from a server outside the TestFlows cloud, sign-in from inside it. This file is rewritten on every change and at least every 60 minutes. If it is older than 75 minutes, treat the status as unknown.
 
-Updated 2026-12-07 16:54 UTC.
+Updated 2026-12-07 17:12 UTC.
 
 ## Now
 
-Every component is operational.
+Sessions on standard-ie in EU are down.
 
 | Component | Status |
 |---|---|
@@ -14,12 +14,12 @@ Every component is operational.
 | API | Operational |
 | Sign-in | Operational |
 | Sessions on dedicated-ip in EU | Operational |
-| Sessions on standard-ie in EU | Operational |
+| Sessions on standard-ie in EU | Down |
 | Sessions on standard-ip in EU | Operational |
 
 ## Open incidents
 
-None.
+- Sessions on standard-ie in EU down since 2026-12-07 17:12 UTC. Detected automatically.
 
 ## Past 14 days
 
