@@ -1,5 +1,5 @@
 {
- "updated": 1796680639,
+ "updated": 1796682532,
  "since": 1794754776,
  "stale_after": 4500,
  "components": [
@@ -26,12 +26,12 @@
   {
    "id": "sessions/standard-ie",
    "name": "Sessions on standard-ie in EU",
-   "level": "operational"
+   "level": "down"
   },
   {
    "id": "sessions/standard-ip",
    "name": "Sessions on standard-ip in EU",
-   "level": "operational"
+   "level": "down"
   }
  ],
  "incidents": [
@@ -208,6 +208,18 @@
    "level": "down",
    "from": 1796678839,
    "to": 1796680639
+  },
+  {
+   "component": "sessions/standard-ie",
+   "level": "down",
+   "from": 1796682532,
+   "to": null
+  },
+  {
+   "component": "sessions/standard-ip",
+   "level": "down",
+   "from": 1796682532,
+   "to": null
   }
  ]
 }
