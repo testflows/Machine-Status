@@ -1,5 +1,5 @@
 {
- "updated": 1796624709,
+ "updated": 1796625019,
  "since": 1794754776,
  "stale_after": 4500,
  "components": [
@@ -11,7 +11,7 @@
   {
    "id": "api",
    "name": "API",
-   "level": "degraded"
+   "level": "operational"
   },
   {
    "id": "sign-in",
@@ -21,7 +21,7 @@
   {
    "id": "sessions/dedicated-ip",
    "name": "Sessions on dedicated-ip in EU",
-   "level": "down"
+   "level": "operational"
   },
   {
    "id": "sessions/standard-ie",
@@ -129,7 +129,7 @@
    "component": "sessions/dedicated-ip",
    "level": "down",
    "from": 1796585099,
-   "to": null
+   "to": 1796624743
   },
   {
    "component": "sessions/standard-ip",
@@ -141,7 +141,7 @@
    "component": "api",
    "level": "degraded",
    "from": 1796624709,
-   "to": null
+   "to": 1796624774
   }
  ]
 }
