@@ -7,7 +7,21 @@
   <author>
     <name>TestFlows</name>
   </author>
-  <updated>2026-12-08T17:22:48Z</updated>
+  <updated>2026-12-08T17:33:31Z</updated>
+  <entry>
+    <id>https://status.testflows.com/#sessions/standard-ip-1796743610-1796751211</id>
+    <title>Sessions on standard-ip in EU operational again</title>
+    <updated>2026-12-08T17:33:31Z</updated>
+    <link href="https://status.testflows.com/#sessions/standard-ip-1796743610-1796751211" />
+    <content type="text">Sessions on standard-ip in EU was down for 2 hours 7 minutes, from 2026-12-08 15:26 UTC to 2026-12-08 17:33 UTC.</content>
+  </entry>
+  <entry>
+    <id>https://status.testflows.com/#sessions/standard-ie-1796750568-1796751211</id>
+    <title>Sessions on standard-ie in EU operational again</title>
+    <updated>2026-12-08T17:33:31Z</updated>
+    <link href="https://status.testflows.com/#sessions/standard-ie-1796750568-1796751211" />
+    <content type="text">Sessions on standard-ie in EU was down for 11 minutes, from 2026-12-08 17:22 UTC to 2026-12-08 17:33 UTC.</content>
+  </entry>
   <entry>
     <id>https://status.testflows.com/#sessions/standard-ie-1796750568</id>
     <title>Sessions on standard-ie in EU down</title>
@@ -343,19 +357,5 @@
     <updated>2026-12-06T18:54:29Z</updated>
     <link href="https://status.testflows.com/#sessions/dedicated-ip-1796582383-1796583269" />
     <content type="text">Sessions on dedicated-ip in EU was down for 15 minutes, from 2026-12-06 18:39 UTC to 2026-12-06 18:54 UTC.</content>
-  </entry>
-  <entry>
-    <id>https://status.testflows.com/#sessions/dedicated-ip-1796582383</id>
-    <title>Sessions on dedicated-ip in EU down</title>
-    <updated>2026-12-06T18:39:43Z</updated>
-    <link href="https://status.testflows.com/#sessions/dedicated-ip-1796582383" />
-    <content type="text">Sessions on dedicated-ip in EU down since 2026-12-06 18:39 UTC. Detected automatically.</content>
-  </entry>
-  <entry>
-    <id>https://status.testflows.com/#sessions/standard-ip-1796580637-1796581797</id>
-    <title>Sessions on standard-ip in EU operational again</title>
-    <updated>2026-12-06T18:29:57Z</updated>
-    <link href="https://status.testflows.com/#sessions/standard-ip-1796580637-1796581797" />
-    <content type="text">Sessions on standard-ip in EU was down for 19 minutes, from 2026-12-06 18:10 UTC to 2026-12-06 18:29 UTC.</content>
   </entry>
 </feed>
