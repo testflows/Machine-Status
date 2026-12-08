@@ -2,11 +2,11 @@
 
 > The current status of TestFlows Machine. The website, the API and sessions are checked from a server outside the TestFlows cloud, sign-in from inside it. This file is rewritten on every change and at least every 60 minutes. If it is older than 75 minutes, treat the status as unknown.
 
-Updated 2026-12-08 14:46 UTC.
+Updated 2026-12-08 14:56 UTC.
 
 ## Now
 
-Sessions on dedicated-ip in EU, Sessions on standard-ie in EU, Sessions on standard-ip in EU are down.
+Sessions on dedicated-ip in EU, Sessions on standard-ie in EU are down.
 
 | Component | Status |
 |---|---|
@@ -15,11 +15,9 @@ Sessions on dedicated-ip in EU, Sessions on standard-ie in EU, Sessions on stand
 | Sign-in | Operational |
 | Sessions on dedicated-ip in EU | Down |
 | Sessions on standard-ie in EU | Down |
-| Sessions on standard-ip in EU | Down |
+| Sessions on standard-ip in EU | Operational |
 
 ## Open incidents
-
-- Sessions on standard-ip in EU down since 2026-12-08 05:56 UTC. Detected automatically.
 
 - Sessions on dedicated-ip in EU down since 2026-12-08 13:26 UTC. Detected automatically.
 
@@ -28,6 +26,8 @@ Sessions on dedicated-ip in EU, Sessions on standard-ie in EU, Sessions on stand
 ## Past 14 days
 
 - Sessions on standard-ie in EU down for 6 hours 30 minutes from 2026-12-08 05:56 UTC. Detected automatically.
+
+- Sessions on standard-ip in EU down for 9 hours from 2026-12-08 05:56 UTC. Detected automatically.
 
 - Sessions on standard-ip in EU down for 29 minutes from 2026-12-08 02:12 UTC. Detected automatically.
 
