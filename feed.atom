@@ -7,7 +7,14 @@
   <author>
     <name>TestFlows</name>
   </author>
-  <updated>2026-12-11T01:32:48Z</updated>
+  <updated>2026-12-11T04:56:39Z</updated>
+  <entry>
+    <id>https://status.testflows.com/#api-1796964999</id>
+    <title>API degraded</title>
+    <updated>2026-12-11T04:56:39Z</updated>
+    <link href="https://status.testflows.com/#api-1796964999" />
+    <content type="text">API degraded since 2026-12-11 04:56 UTC. Detected automatically.</content>
+  </entry>
   <entry>
     <id>https://status.testflows.com/#sessions/dedicated-ip-1796942081-1796952768</id>
     <title>Sessions on dedicated-ip in EU operational again</title>
@@ -350,12 +357,5 @@
     <updated>2026-12-07T10:54:42Z</updated>
     <link href="https://status.testflows.com/#sessions/dedicated-ip-1796635460-1796640882" />
     <content type="text">Sessions on dedicated-ip in EU was down for 1 hour 30 minutes, from 2026-12-07 09:24 UTC to 2026-12-07 10:54 UTC.</content>
-  </entry>
-  <entry>
-    <id>https://status.testflows.com/#sessions/dedicated-ip-1796635460</id>
-    <title>Sessions on dedicated-ip in EU down</title>
-    <updated>2026-12-07T09:24:20Z</updated>
-    <link href="https://status.testflows.com/#sessions/dedicated-ip-1796635460" />
-    <content type="text">Sessions on dedicated-ip in EU down since 2026-12-07 09:24 UTC. Detected automatically.</content>
   </entry>
 </feed>

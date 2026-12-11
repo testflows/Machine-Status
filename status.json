@@ -1,5 +1,5 @@
 {
- "updated": 1796961653,
+ "updated": 1796964999,
  "since": 1794754776,
  "stale_after": 4500,
  "components": [
@@ -11,7 +11,7 @@
   {
    "id": "api",
    "name": "API",
-   "level": "operational"
+   "level": "degraded"
   },
   {
    "id": "sign-in",
@@ -304,6 +304,12 @@
    "level": "down",
    "from": 1796942081,
    "to": 1796952768
+  },
+  {
+   "component": "api",
+   "level": "degraded",
+   "from": 1796964999,
+   "to": null
   }
  ]
 }
