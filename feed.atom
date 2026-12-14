@@ -7,7 +7,14 @@
   <author>
     <name>TestFlows</name>
   </author>
-  <updated>2026-12-14T13:22:06Z</updated>
+  <updated>2026-12-14T13:37:56Z</updated>
+  <entry>
+    <id>https://status.testflows.com/#sessions/dedicated-ip-1797255476</id>
+    <title>Sessions on dedicated-ip in EU down</title>
+    <updated>2026-12-14T13:37:56Z</updated>
+    <link href="https://status.testflows.com/#sessions/dedicated-ip-1797255476" />
+    <content type="text">Sessions on dedicated-ip in EU down since 2026-12-14 13:37 UTC. Detected automatically.</content>
+  </entry>
   <entry>
     <id>https://status.testflows.com/#sessions/standard-ie-1797254005-1797254526</id>
     <title>Sessions on standard-ie in EU operational again</title>
@@ -350,12 +357,5 @@
     <updated>2026-12-08T12:26:45Z</updated>
     <link href="https://status.testflows.com/#sessions/standard-ie-1796709408-1796732805" />
     <content type="text">Sessions on standard-ie in EU was down for 6 hours 30 minutes, from 2026-12-08 05:56 UTC to 2026-12-08 12:26 UTC.</content>
-  </entry>
-  <entry>
-    <id>https://status.testflows.com/#sessions/standard-ie-1796709408</id>
-    <title>Sessions on standard-ie in EU down</title>
-    <updated>2026-12-08T05:56:48Z</updated>
-    <link href="https://status.testflows.com/#sessions/standard-ie-1796709408" />
-    <content type="text">Sessions on standard-ie in EU down since 2026-12-08 05:56 UTC. Detected automatically.</content>
   </entry>
 </feed>
