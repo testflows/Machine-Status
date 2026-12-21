@@ -2,7 +2,7 @@
 
 > The current status of TestFlows Machine. The website, the API and sessions are checked from a server outside the TestFlows cloud, sign-in from inside it. This file is rewritten on every change and at least every 60 minutes. If it is older than 75 minutes, treat the status as unknown.
 
-Updated 2026-12-21 14:51 UTC.
+Updated 2026-12-21 15:52 UTC.
 
 ## Now
 
@@ -102,8 +102,6 @@ None.
 - Sessions on standard-ie in EU down for 14 minutes from 2026-12-07 17:12 UTC. Detected automatically.
 
 - Sessions on standard-ip in EU down for 13 minutes from 2026-12-07 16:42 UTC. Detected automatically.
-
-- Sessions on dedicated-ip in EU down for 4 hours 14 minutes from 2026-12-07 11:25 UTC. Detected automatically.
 
 ## Machine-readable
 
