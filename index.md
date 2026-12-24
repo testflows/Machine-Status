@@ -2,16 +2,16 @@
 
 > The current status of TestFlows Machine. The website, the API and sessions are checked from a server outside the TestFlows cloud, sign-in from inside it. This file is rewritten on every change and at least every 60 minutes. If it is older than 75 minutes, treat the status as unknown.
 
-Updated 2026-12-24 05:01 UTC.
+Updated 2026-12-24 05:55 UTC.
 
 ## Now
 
-Every component is operational.
+API is degraded.
 
 | Component | Status |
 |---|---|
 | Website | Operational |
-| API | Operational |
+| API | Degraded |
 | Sign-in | Operational |
 | Sessions on dedicated-ip in EU | Operational |
 | Sessions on standard-ie in EU | Operational |
@@ -19,7 +19,7 @@ Every component is operational.
 
 ## Open incidents
 
-None.
+- API degraded since 2026-12-24 05:55 UTC. Detected automatically.
 
 ## Past 14 days
 
@@ -62,8 +62,6 @@ None.
 - Sessions on standard-ie in EU down for 2 hours 58 minutes from 2026-12-10 22:34 UTC. Detected automatically.
 
 - Sessions on standard-ip in EU down for 2 hours 58 minutes from 2026-12-10 22:34 UTC. Detected automatically.
-
-- API degraded for 1 minute from 2026-12-10 05:21 UTC. Detected automatically.
 
 ## Machine-readable
 
